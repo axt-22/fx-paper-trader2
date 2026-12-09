@@ -1,14 +1,14 @@
 {
-  "prev_exposure": 0.0,
-  "prev_prob_signal": 0,
-  "pending_cost": 0.0005230252623558044,
-  "equity": 1.0402799483543401,
+  "prev_exposure": 1.7378225127855937,
+  "prev_prob_signal": 1,
+  "pending_cost": 0.0005213467538356781,
+  "equity": 1.0397358556614287,
   "peak_equity": 1.0402799483543401,
-  "consecutive_losses": 0,
+  "consecutive_losses": 1,
   "cooldown_days_remaining": 0,
   "risk_stop_active": false,
   "risk_reason": "consecutive_losses",
-  "last_decision_date": "2026-12-08",
+  "last_decision_date": "2026-12-09",
   "last_train_week": "2026-W50",
   "last_train_date": "2026-12-07"
 }
